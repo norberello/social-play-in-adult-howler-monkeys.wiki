@@ -1,0 +1,2 @@
+Welcome to the social-play-in-adult-howler-monkeys wiki!
+We aimed to examine the social and ecological variables affecting adult social play in howler monkeys and shed further light in the potential roles this behaviour may have. 
